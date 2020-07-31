@@ -97,9 +97,9 @@ PC방 및 가정에 화상채팅용 카메라가 보급되는 데 상당한 공�
 
 ## UI 프로토타입
 
-메인화면
+### 메인화면
 ![메인화면](https://user-images.githubusercontent.com/49264011/89014103-fab0f680-d34f-11ea-86ab-9f5df975a71b.png)
 
 
-화상 채팅 화면
+### 화상 채팅 화면
 ![화상 채팅 화면](https://user-images.githubusercontent.com/34932546/89014077-f258bb80-d34f-11ea-943e-1650978fb398.jpg) 
