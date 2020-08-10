@@ -15,3 +15,8 @@
 사실상 `result` 만 받아서 사용하면 됩니다.
 ex) `http://27.96.131.55:1024/nlp/좋네요` 
  ->  `{"data": "\uc88b\ub124\uc694", "score": 95.5646812915802, "result": "positive"}`
+
+
+-- issue --
+Django에서 케라스 모델 load 문제
+https://github.com/boostcamp-2020/relay_09/issues/2
